@@ -46,4 +46,8 @@ Uses the C# compiler that comes with Windows, no Visual Studio needed. The WebVi
 
 Installer switches: `/quiet /desktop /startup`, and `/uninstall /quiet` to remove.
 
+## License
+
+MIT. The bundled WebView2 libraries are Microsoft's and have their own license.
+
 Not affiliated with YouTube or Google.
