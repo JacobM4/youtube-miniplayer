@@ -1,6 +1,6 @@
 # youtube-miniplayer
 
-YouTube in a small always-on-top window. Windows 11, 64-bit.
+A Windows tray app that plays YouTube in a small window that stays on top of other windows. Browse YouTube as usual, and when you open a video the window shrinks to just the video. Written in C# with WebView2, for 64-bit Windows 11.
 
 ## Features
 
@@ -27,12 +27,6 @@ YouTube in a small always-on-top window. Windows 11, 64-bit.
 - Not signed, so SmartScreen may warn
 - Needs the WebView2 runtime (included in Windows 11)
 - Installer switches: `/quiet /desktop /startup`, `/uninstall`
-
-## Known issues
-
-- No real fullscreen, the fullscreen button toggles mini view
-- Google may block sign-in
-- Mini view can break if YouTube changes its page
 
 ## Build
 
